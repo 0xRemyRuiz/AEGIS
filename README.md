@@ -1,6 +1,6 @@
 AEGIS
 =====
-Automated Event &amp; Global Incident System - Un SOC clés en mains
+Automated Event &amp; Global Incident System - Un SIEM clés en mains
 
 Projet d'étude à YNOV dont le sujet est le suivant.
 
@@ -10,3 +10,13 @@ processus manuels par une plateforme centralisée et moderne. Cette solution doi
 permettre aux analystes de suivre un incident de sa détection à sa résolution, de
 collaborer efficacement et de capitaliser sur les connaissances acquises pour
 mieux anticiper les futures attaques.
+
+TODO
+====
+
+ - script install wazuh sur debian 13
+ - durcissement linux (AppArmor, SELinux, GPG, SSL, etc...) éventuellement utiliser ansible
+ - documentation installation wazuh
+ - lister les éléments nécessaires à la détection d'incident
+ - lister les éléments nécessaires à la résolution d'incident (base de données ? KDB ?)
+ - explication ssl ? explication interface utilisateur ?
